@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env*
+*.key
+*.pem
+Puck-audio/
+Puck-audio.lock
+Puck-status.txt
+Orbita-Puck*.html
+*.tmp
+.vscode/
+.idea/
+Thumbs.db
